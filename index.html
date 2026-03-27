@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baraka.uz | O'zbekistoning Eng Yirik E'lonlar Platformasi</title>
+    <meta name="description" content="Baraka.uz - O'zbekistondagi eng katta bepul e'lonlar sayti. Ko'chmas mulk, transport, elektronika, ish va boshqa e'lonlarni toping.">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="header-top">
+            <div class="container header-top-inner">
+                <div class="header-location">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span id="selectedCity">Toshkent</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="header-right-links">
+                    <a href="#" class="header-link"><i class="fas fa-question-circle"></i> Yordam</a>
+                    <a href="#" class="header-link lang-switcher"><i class="fas fa-globe"></i> UZ</a>
+                    <a href="dashboard.html" class="header-link"><i class="fas fa-heart"></i> Saralanganlar</a>
+                    <a href="dashboard.html" class="header-link"><i class="fas fa-envelope"></i> Xabarlar</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container header-main-inner">
+                <a href="index.html" class="logo">
+                    <span class="logo-baraka">Baraka</span><span class="logo-dot">.</span><span class="logo-uz">uz</span>
+                </a>
+                <div class="search-bar">
+                    <div class="search-category">
+                        <select id="categorySelect">
+                            <option>Barcha</option>
+                            <option>Ko'chmas mulk</option>
+                            <option>Transport</option>
+                            <option>Elektronika</option>
+                            <option>Ish</option>
+                            <option>Uy va bog'</option>
+                        </select>
+                    </div>
+                    <input type="text" class="search-input" id="searchInput" placeholder="Nima qidiryapsiz?">
+                    <button class="search-btn" id="searchBtn"><i class="fas fa-search"></i> Qidirish</button>
+                </div>
+                <a href="post-ad.html" class="btn-post-ad">
+                    <i class="fas fa-plus"></i> E'lon berish
+                </a>
+                <div class="header-user" id="headerUser">
+                    <a href="dashboard.html" class="user-profile-nav">
+                        <div class="ua-circle-mini">S</div>
+                        <span>Sherxon</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- CITY SELECTOR MODAL -->
+    <div class="modal-overlay" id="cityModal">
+        <div class="city-modal">
+            <div class="modal-header">
+                <h3>Shaharni tanlang</h3>
+                <button class="modal-close" id="closeCityModal"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="cities-grid">
+                <button class="city-btn active" data-city="Toshkent">Toshkent</button>
+                <button class="city-btn" data-city="Samarqand">Samarqand</button>
+                <button class="city-btn" data-city="Buxoro">Buxoro</button>
+                <button class="city-btn" data-city="Namangan">Namangan</button>
+                <button class="city-btn" data-city="Andijon">Andijon</button>
+                <button class="city-btn" data-city="Farg'ona">Farg'ona</button>
+                <button class="city-btn" data-city="Nukus">Nukus</button>
+                <button class="city-btn" data-city="Qarshi">Qarshi</button>
+                <button class="city-btn" data-city="Termiz">Termiz</button>
+                <button class="city-btn" data-city="Jizzax">Jizzax</button>
+                <button class="city-btn" data-city="Guliston">Guliston</button>
+                <button class="city-btn" data-city="Navoiy">Navoiy</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- HERO BANNER -->
+    <section class="hero-banner">
+        <div class="hero-slider" id="heroSlider">
+            <div class="hero-slide active" style="background: linear-gradient(135deg, #1a3a6e 0%, #0d6efd 100%);">
+                <div class="container hero-content">
+                    <h1>Sotib oling. Soting.<br><span>Baraka bilan!</span></h1>
+                    <p>O'zbekiston bo'ylab millionlab e'lonlar bir joyda</p>
+                    <a href="#listings" class="btn-hero">E'lonlarni ko'rish <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="hero-image-side">
+                    <div class="hero-floating-card card-1">
+                        <i class="fas fa-home"></i>
+                        <span>Ko'chmas mulk</span>
+                        <strong>12,450 ta</strong>
+                    </div>
+                    <div class="hero-floating-card card-2">
+                        <i class="fas fa-car"></i>
+                        <span>Transport</span>
+                        <strong>8,320 ta</strong>
+                    </div>
+                    <div class="hero-floating-card card-3">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>Elektronika</span>
+                        <strong>35,100 ta</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="container">
+                <div class="stats-bar">
+                    <div class="stat-item">
+                        <strong>2.5M+</strong>
+                        <span>Faol e'lonlar</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <strong>850K+</strong>
+                        <span>Foydalanuvchilar</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <strong>14</strong>
+                        <span>Viloyatlar</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <strong>Bepul</strong>
+                        <span>E'lon berish</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KATEGORIYALAR -->
+    <section class="categories-section section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kategoriyalar</h2>
+                <a href="#" class="see-all">Barchasini ko'rish <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="categories-grid">
+                <a href="listings.html?cat=kochmas-mulk" class="category-card" data-cat="kochmas-mulk">
+                    <div class="cat-icon" style="background: linear-gradient(135deg, #667eea, #764ba2)">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <span class="cat-name">Ko'chmas Mulk</span>
+                    <small class="cat-count">12,450 ta</small>
+                </a>
+                <a href="listings.html?cat=transport" class="category-card" data-cat="transport">
+                    <div class="cat-icon" style="background: linear-gradient(135deg, #f093fb, #f5576c)">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <span class="cat-name">Transport</span>
+                    <small class="cat-count">8,320 ta</small>
+                </a>
+                <a href="listings.html?cat=elektronika" class="category-card" data-cat="elektronika">
+                    <div class="cat-icon" style="background: linear-gradient(135deg, #4facfe, #00f2fe)">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <span class="cat-name">Elektronika</span>
+                    <small class="cat-count">35,100 ta</small>
+                </a>
+                <a href="listings.html?cat=ish" class="category-card" data-cat="ish">
+                    <div class="cat-icon" style="background: linear-gradient(135deg, #43e97b, #38f9d7)">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <span class="cat-name">Ish va Vakansiya</span>
+                    <small class="cat-count">5,780 ta</small>
+                </a>
+                <a href="listings.html?cat=uy-bog" class="category-card" data-cat="uy-bog">
+                    <div class="cat-icon" style="background: linear-gradient(135deg, #fa709a, #fee140)">
+                        <i class="fas fa-couch"></i>
+                    </div>
+                    <span class="cat-name">Uy va Bog'</span>
+                    <small class="cat-count">9,640 ta</small>
+                </a>
+                <a href="listings.html?cat=shaxsiy" class="category-card" data-cat="shaxsiy">
+                    <div class="cat-icon" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb)">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <span class="cat-name">Kiyim va Moda</span>
+                    <small class="cat-count">18,200 ta</small>
+                </a>
+                <a href="listings.html?cat=sport" class="category-card" data-cat="sport">
+                    <div class="cat-icon" style="background: linear-gradient(135deg, #fccb90, #d57eeb)">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                    <span class="cat-name">Sport</span>
+                    <small class="cat-count">4,190 ta</small>
+                </a>
+                <a href="listings.html?cat=bolalar" class="category-card" data-cat="bolalar">
+                    <div class="cat-icon" style="background: linear-gradient(135deg, #fddb92, #d1fdff)">
+                        <i class="fas fa-baby"></i>
+                    </div>
+                    <span class="cat-name">Bolalar Uchun</span>
+                    <small class="cat-count">7,350 ta</small>
+                </a>
+                <a href="listings.html?cat=xizmatlar" class="category-card" data-cat="xizmatlar">
+                    <div class="cat-icon" style="background: linear-gradient(135deg, #89f7fe, #66a6ff)">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <span class="cat-name">Xizmatlar</span>
+                    <small class="cat-count">11,030 ta</small>
+                </a>
+                <a href="listings.html?cat=boshqa" class="category-card" data-cat="boshqa">
+                    <div class="cat-icon" style="background: linear-gradient(135deg, #96fbc4, #f9f586)">
+                        <i class="fas fa-th-large"></i>
+                    </div>
+                    <span class="cat-name">Boshqalar</span>
+                    <small class="cat-count">6,900 ta</small>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIP E'LONLAR -->
+    <section class="vip-section section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fas fa-crown vip-crown"></i> VIP E'lonlar</h2>
+                <a href="#" class="see-all">Barchasini ko'rish <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="listings-grid vip-grid" id="vipListings">
+                <!-- VIP cards generated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- OXIRGI E'LONLAR -->
+    <section class="listings-section section" id="listings">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Yangi E'lonlar</h2>
+                <div class="listings-tabs">
+                    <button class="tab-btn active" data-tab="all">Barchasi</button>
+                    <button class="tab-btn" data-tab="kochmas-mulk">Ko'chmas mulk</button>
+                    <button class="tab-btn" data-tab="transport">Transport</button>
+                    <button class="tab-btn" data-tab="elektronika">Elektronika</button>
+                </div>
+            </div>
+            <div class="listings-grid" id="mainListings">
+                <!-- Generated by JS -->
+            </div>
+            <div class="load-more-wrap">
+                <button class="btn-load-more" id="loadMoreBtn">
+                    <i class="fas fa-sync-alt"></i> Ko'proq ko'rsatish
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- APP DOWNLOAD BANNER -->
+    <section class="app-banner section">
+        <div class="container">
+            <div class="app-banner-inner">
+                <div class="app-banner-text">
+                    <h2>Baraka.uz ilovasini <span>yuklab oling!</span></h2>
+                    <p>Qulay qidiruv, tezkor bildirishnomalar va ko'p narsa</p>
+                    <div class="app-buttons">
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-google-play"></i>
+                            <div>
+                                <small>Google Play'dan</small>
+                                <strong>Yuklab olish</strong>
+                            </div>
+                        </a>
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-apple"></i>
+                            <div>
+                                <small>App Store'dan</small>
+                                <strong>Yuklab olish</strong>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="app-banner-img">
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <div class="phone-header-bar"></div>
+                            <div class="phone-content">
+                                <div class="ph-logo">baraka.uz</div>
+                                <div class="ph-search"></div>
+                                <div class="ph-card"></div>
+                                <div class="ph-card"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span>Baraka</span><span class="logo-dot">.</span><span>uz</span>
+                    </a>
+                    <p>O'zbekistondagi eng yirik bepul e'lonlar platformasi. Sotib oling, soting, ijaraga bering.</p>
+                    <div class="footer-socials">
+                        <a href="#"><i class="fab fa-telegram-plane"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Kategoriyalar</h4>
+                    <ul>
+                        <li><a href="#">Ko'chmas Mulk</a></li>
+                        <li><a href="#">Transport</a></li>
+                        <li><a href="#">Elektronika</a></li>
+                        <li><a href="#">Ish va Vakansiya</a></li>
+                        <li><a href="#">Uy va Bog'</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Kompaniya</h4>
+                    <ul>
+                        <li><a href="#">Biz haqimizda</a></li>
+                        <li><a href="#">Yangiliklar</a></li>
+                        <li><a href="#">Hamkorlik</a></li>
+                        <li><a href="#">Reklama</a></li>
+                        <li><a href="#">Karyera</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Yordam</h4>
+                    <ul>
+                        <li><a href="#">E'lon berish qoidalari</a></li>
+                        <li><a href="#">Maxfiylik siyosati</a></li>
+                        <li><a href="#">Xavfsizlik</a></li>
+                        <li><a href="#">Bizga yozing</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Baraka.uz — Barcha huquqlar himoyalangan.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Foydalanish shartlari</a>
+                    <a href="#">Maxfiylik</a>
+                    <a href="#">Cookie</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- NOTIFICATION TOAST -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMsg">Saralanganlarga qo'shildi!</span>
+    </div>
+
+    <script src="js/listings.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

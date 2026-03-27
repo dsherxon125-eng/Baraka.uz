@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E'lon | Baraka.uz</title>
+    <meta name="description" content="E'lon tafsilotlari — Baraka.uz">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/listing.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="listing-page">
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="header-top">
+            <div class="container header-top-inner">
+                <div class="header-location">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Toshkent</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="header-right-links">
+                    <a href="#" class="header-link"><i class="fas fa-globe"></i> UZ</a>
+                    <a href="dashboard.html" class="header-link"><i class="fas fa-heart"></i> Saralanganlar</a>
+                    <a href="dashboard.html" class="header-link"><i class="fas fa-envelope"></i> Xabarlar</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container header-main-inner">
+                <a href="index.html" class="logo">
+                    <span class="logo-baraka">Baraka</span><span class="logo-dot">.</span><span class="logo-uz">uz</span>
+                </a>
+                <div class="search-bar">
+                    <input type="text" class="search-input" placeholder="Nima qidiryapsiz?">
+                    <button class="search-btn"><i class="fas fa-search"></i> Qidirish</button>
+                </div>
+                <a href="post-ad.html" class="btn-post-ad"><i class="fas fa-plus"></i> E'lon berish</a>
+                <a href="dashboard.html" class="user-profile-nav">
+                    <div class="ua-circle-mini">S</div>
+                    <span>Sherxon</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb-bar">
+        <div class="container">
+            <nav class="breadcrumb">
+                <a href="index.html">Bosh sahifa</a>
+                <i class="fas fa-chevron-right"></i>
+                <a href="#" id="breadCat">Ko'chmas mulk</a>
+                <i class="fas fa-chevron-right"></i>
+                <span id="breadTitle">iPhone 15 Pro Max</span>
+            </nav>
+            <div class="listing-actions-top">
+                <button class="action-btn" id="favBtnTop"><i class="far fa-heart"></i> Saralash</button>
+                <button class="action-btn" id="shareBtn"><i class="fas fa-share-alt"></i> Ulashish</button>
+                <button class="action-btn"><i class="fas fa-flag"></i> Shikoyat</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main class="listing-main">
+        <div class="container">
+            <div class="listing-layout">
+
+                <!-- LEFT COLUMN -->
+                <div class="listing-left">
+
+                    <!-- GALLERY -->
+                    <div class="gallery-section">
+                        <div class="gallery-main" id="galleryMain">
+                            <img src="" alt="Main photo" id="mainPhoto">
+                            <div class="gallery-overlay-badge" id="listingBadge"></div>
+                            <button class="gallery-nav prev" id="galleryPrev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="gallery-nav next" id="galleryNext"><i class="fas fa-chevron-right"></i></button>
+                            <div class="gallery-counter" id="galleryCounter">1 / 4</div>
+                        </div>
+                        <div class="gallery-thumbs" id="galleryThumbs"></div>
+                    </div>
+
+                    <!-- TAVSIF -->
+                    <div class="detail-card">
+                        <h2 class="detail-card-title">Tavsif</h2>
+                        <div class="listing-description" id="listingDesc">
+                            <!-- Filled by JS -->
+                        </div>
+                    </div>
+
+                    <!-- PARAMETRLAR -->
+                    <div class="detail-card">
+                        <h2 class="detail-card-title">Xususiyatlar</h2>
+                        <div class="listing-params" id="listingParams">
+                            <!-- Filled by JS -->
+                        </div>
+                    </div>
+
+                    <!-- XARITA -->
+                    <div class="detail-card">
+                        <h2 class="detail-card-title"><i class="fas fa-map-marker-alt"></i> Joylashuv</h2>
+                        <div class="map-placeholder">
+                            <div class="map-overlay">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span id="mapLocation">Toshkent, Yunusobod tumani</span>
+                            </div>
+                            <div class="map-grid">
+                                <div class="map-grid-inner"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- RIGHT COLUMN (SIDEBAR) -->
+                <aside class="listing-sidebar">
+
+                    <!-- NARX VA SARLAVHA -->
+                    <div class="sidebar-card price-card">
+                        <div class="listing-price" id="detailPrice">155 000 000 so'm</div>
+                        <h1 class="listing-title" id="detailTitle">3 xonali zamonaviy kvartira</h1>
+                        <div class="listing-meta-row">
+                            <span><i class="fas fa-map-marker-alt"></i> <span id="detailLocation">Toshkent</span></span>
+                            <span><i class="fas fa-clock"></i> <span id="detailDate">Bugun</span></span>
+                        </div>
+                        <div class="listing-meta-row">
+                            <span><i class="fas fa-eye"></i> <span id="detailViews">342</span> ko'rildi</span>
+                            <span><i class="fas fa-tag"></i> ID: <span id="detailId">1001</span></span>
+                        </div>
+                    </div>
+
+                    <!-- SOTUVCHI -->
+                    <div class="sidebar-card seller-card">
+                        <div class="seller-header">
+                            <div class="seller-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="seller-info">
+                                <h3 id="sellerName">Sherxon Davronov</h3>
+                                <div class="seller-rating">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>4.5</span>
+                                </div>
+                                <small id="sellerMember">A'zo: 2022 yildan</small>
+                            </div>
+                        </div>
+                        <div class="seller-stats">
+                            <div class="s-stat">
+                                <strong>24</strong>
+                                <span>E'lonlar</span>
+                            </div>
+                            <div class="s-stat">
+                                <strong>98%</strong>
+                                <span>Javob</span>
+                            </div>
+                            <div class="s-stat">
+                                <strong>∼30 min</strong>
+                                <span>Vaqt</span>
+                            </div>
+                        </div>
+                        <button class="btn-phone" id="phoneBtn">
+                            <i class="fas fa-phone-alt"></i>
+                            <span id="phoneText">Raqamni ko'rish</span>
+                        </button>
+                        <button class="btn-message" id="msgBtn">
+                            <i class="fas fa-comment-dots"></i> Xabar yozish
+                        </button>
+                        <a href="#" class="seller-profile-link">
+                            <i class="fas fa-user"></i> Sotuvchi haqida
+                        </a>
+                    </div>
+
+                    <!-- XAVFSIZLIK -->
+                    <div class="sidebar-card safety-card">
+                        <h4><i class="fas fa-shield-alt"></i> Xavfsiz sotuv uchun:</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Tovarni ko'rib oling</li>
+                            <li><i class="fas fa-check"></i> Hujjatlarni tekshiring</li>
+                            <li><i class="fas fa-check"></i> Oldindan pul o'tkazmang</li>
+                            <li><i class="fas fa-check"></i> Shubhali bo'lsa, bildiring</li>
+                        </ul>
+                    </div>
+
+                </aside>
+            </div>
+
+            <!-- O'XSHASH E'LONLAR -->
+            <section class="similar-section">
+                <div class="section-header">
+                    <h2 class="section-title">O'xshash E'lonlar</h2>
+                    <a href="index.html" class="see-all">Barchasi <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="listings-grid" id="similarListings"></div>
+            </section>
+        </div>
+    </main>
+
+    <!-- CHAT MODAL -->
+    <div class="modal-overlay" id="chatModal">
+        <div class="chat-modal">
+            <div class="modal-header">
+                <h3><i class="fas fa-comment-dots"></i> Xabar yozish</h3>
+                <button class="modal-close" id="closeChatModal"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="chat-msg system">Salom! E'lon haqida savollaringiz bo'lsa, menga yozing.</div>
+            </div>
+            <div class="chat-input-row">
+                <input type="text" class="chat-input" id="chatInput" placeholder="Xabaringizni yozing...">
+                <button class="chat-send-btn" id="chatSendBtn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast"><i class="fas fa-check-circle"></i><span id="toastMsg">Nusxa olindi!</span></div>
+
+    <script src="js/listings.js"></script>
+    <script src="js/listing-detail.js"></script>
+</body>
+</html>
